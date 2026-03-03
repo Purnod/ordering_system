@@ -1,0 +1,237 @@
+/* Page wide CSS */
+
+.navbar{
+    display: flex;
+    /* justify-content: space-between; */
+    align-items: center;
+    background-color: #f6d276;
+}
+
+.navlogo img{
+    width: 250px;
+    height: 50px;
+}
+
+
+/* menu items  */
+
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    justify-content: center;
+    align-items: center;
+}
+.popup-content {
+    background: white;
+    padding: 50px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#Order_Login{
+    transition: margin-right 0.3s ease;
+}
+
+.Menu_Card_Section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.Menu_Card {
+    background: white;
+    border-radius: 12px;
+    margin-top: 30px;
+    width: 220px;
+    padding: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.Menu_Card:hover {
+    transform: scale(1.05);
+}
+
+.Menu_Card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+.Menu_Card h3 {
+    margin: 10px 0 5px;
+}
+
+.Menu_Card p {
+    margin: 0;
+    font-weight: bold;
+}
+
+
+/* cart section */
+
+/* ============================= */
+/* Floating Cart Toggle Button  */
+/* ============================= */
+
+#cart-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #222;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 30px;
+    cursor: pointer;
+    z-index: 1100;
+    font-weight: bold;
+    transition: right 0.3s ease;
+}
+
+/* Cart Count Badge */
+#cart-count {
+    background: white;
+    color: #222;
+    border-radius: 50%;
+    padding: 3px 8px;
+    margin-left: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Move cart toggle when sidebar opens */
+#cart-sidebar.open ~ #cart-toggle {
+    right: 380px; /* Sidebar width (350) + 30px spacing */
+}
+
+/* ============================= */
+/* Sidebar                      */
+/* ============================= */
+
+#cart-sidebar {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 350px;
+    height: 100vh;
+    background: #ffffff;
+    box-shadow: -4px 0 15px rgba(0,0,0,0.25);
+    transition: right 0.3s ease;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+}
+
+/* Open state */
+#cart-sidebar.open {
+    right: 0;
+}
+
+body.cart-open #Order_Login {
+    margin-right: 350px; /* same as sidebar width */
+}
+#typeSelectos{
+    display: inline;
+    padding: 10px;
+}
+/* ============================= */
+/* Cart Header                  */
+/* ============================= */
+
+.cart-header {
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cart-header h2 {
+    margin: 0;
+}
+
+/* Close Button */
+#close-cart {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+/* ============================= */
+/* Scrollable Items Area        */
+/* ============================= */
+
+#cart-items-wrapper {
+    flex: 1;               /* Takes available vertical space */
+    overflow-y: auto;      /* Only this section scrolls */
+    padding: 0 20px;
+}
+
+/* Individual Item */
+.cart-item {
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+}
+
+.cart-item h4 {
+    margin: 0 0 5px 0;
+}
+
+.cart-item textarea {
+    width: 100%;
+    margin-top: 6px;
+    padding: 6px;
+    resize: none;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+/* ============================= */
+/* Totals Section (Fixed Bottom)*/
+/* ============================= */
+
+.cart-total-section {
+    padding: 20px;
+    border-top: 1px solid #ddd;
+    background: #fff;
+}
+
+.cart-total-section p {
+    margin: 6px 0;
+}
+
+.cart-total-section h3 {
+    margin: 10px 0;
+}
+
+/* ============================= */
+/* Checkout Button              */
+/* ============================= */
+
+.checkout-btn {
+    width: 100%;
+    padding: 14px;
+    background: green;
+    color: white;
+    border: none;
+    font-size: 16px;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.2s ease;
+}
+
+.checkout-btn:hover {
+    background: #0a8a0a;
+}
+

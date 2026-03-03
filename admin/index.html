@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TITLE OF THE WEBSITE</title>
+        <link rel="stylesheet" href="restaurant.css">
+    </head>
+    <body>
+
+        <nav class="navbar">
+            <div class="navlogo">
+                <a href=""><img src="Media/logo.png" alt="logo for THE WEBSITE"></a>
+            </div>
+            
+            <div class="navlinks">
+                <a href="#Order_Login">Home</a>
+                <a href="#Transactions">Transactions</a>
+                <a href="#Completed_Orders">Completed Orders</a>
+            </div>
+        </nav>
+
+            <div id="order-popup" class="popup" style="display:none;">
+                <div class="popup-content">
+                    <p>A New Order is received!</p>
+                    <button onclick="closePopup()">OK</button>
+                </div>
+            </div>
+        
+        <section id="Transactions">
+            <h2>Transactions</h2>
+            <div id="pending-orders-list"></div>
+        </section>
+
+        <section id="Completed_Orders">
+            <h2> Orders</h2>
+            <div id="completed-orders-list"></div>
+        </section>
+    </body>
+    <script src="restaurant.js"></script>
+</html>

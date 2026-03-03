@@ -1,0 +1,78 @@
+<!-- Project Name:  Odering system-->
+<!-- Start Date: 18th of February 2026  -->
+<!-- Finish Date: 02nd of March 2026 -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>TITLE OF THE WEBSITE</title>
+        <link rel="stylesheet" href="customer.css"> 
+    </head>
+    <body>
+
+        <nav class="navbar">
+            <div class="navlogo">
+                <a href=""><img src="Media/logo.png" alt="logo for THE WEBSITE"></a>
+            </div>
+        </nav>
+        
+        <section id="Order_Login">
+           
+            <div class="Menu_Card_Section" id="menu-section"></div>
+            
+            <div id="order-popup" class="popup">
+                <div class="popup-content">
+                    <p>Order Added Successfully!</p>
+                    <button onclick="closePopup()">OK</button>
+                </div>
+            </div>
+
+        </section>
+
+        
+        <!-- cart section -->
+    <div id="cart-sidebar">
+
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button id="close-cart" onclick="closeCart()">✖</button>
+        </div>
+
+        <div id="cart-items-wrapper">
+            <div id="cart-container"></div>
+        </div>
+        <div id="typeSelectos">
+
+            <h3>Order Type</h3>
+            <label><input type="radio" name="orderType" value="dine-in" checked onchange="calculateTotals()"> Dine-In</label>
+            <label><input type="radio" name="orderType" value="takeaway" onchange="calculateTotals()"> Takeaway</label>
+            <label><input type="radio" name="orderType" value="delivery" onchange="calculateTotals()"> Delivery</label>
+
+            <h3>Payment Method</h3>
+            <label><input type="radio" name="paymentMethod" value="cash" checked onchange="calculateTotals()"> Cash</label>
+            <label><input type="radio" name="paymentMethod" value="card" onchange="calculateTotals()"> Card</label>
+
+        </div>
+
+        <div class="cart-total-section">
+            <p>Subtotal: LKR <span id="subtotal">0</span></p>
+            <p>VAT: LKR <span id="vat">0</span></p>
+            <p>Service Charge: LKR <span id="service">0</span></p>
+            <p id="card-fee-row" style="display:none;">3% Card Processing Fee: LKR <span id="card-fee">0</span></p>
+            <h3>Total: LKR <span id="total">0</span></h3>
+
+            <button class="checkout-btn" onclick="addOrder()">
+                Place Order
+            </button>
+        </div>
+
+    </div>
+
+        <div id="cart-toggle" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        
+
+        
+    </body>
+    <script src="customer.js"></script>
+</html>
